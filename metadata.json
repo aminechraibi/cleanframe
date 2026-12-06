@@ -1,0 +1,6 @@
+{
+  "name": "CleanFrame",
+  "description": "Local-first image metadata analyzer, AI-provenance estimator, and pixel-by-pixel metadata cleaner for PNG, JPEG, and WebP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
